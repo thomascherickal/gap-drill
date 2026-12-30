@@ -1,15 +1,16 @@
-.hero { text-align: center; border-top: 6px solid var(--accent); }
+.hero { text-align: center; }
 .hero .row { justify-content: center; }
 .count { margin: 0.25rem 0; color: var(--muted); }
 .count strong { display: block; font-size: 3.5rem; line-height: 1.1; color: var(--accent); }
 .btn.start { width: min(100%, 22rem); font-size: 1.4rem; min-height: 64px; }
-.gaps, .cards, .forecast { list-style: none; padding-left: 0; }
+.gaps, .forecast { list-style: none; padding-left: 0; }
+.cards { list-style: none; }
 .gaps { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
-.gaps > .card { border-left: 6px solid var(--accent2); margin: 0; }
+.gaps > .card { margin: 0; }
 .gaps .chip { margin-left: 0.5rem; font-size: 0.8rem; }
 .cards li { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; padding: 0.4rem 0; border-bottom: 1px solid var(--line); }
 .cards li a { flex: 1 1 14rem; min-height: 44px; display: flex; align-items: center; }
-.flash { font-size: 1.2rem; min-height: 9rem; border-top: 6px solid var(--accent2); }
+.flash { font-size: 1.2rem; min-height: 9rem; }
 .rich { white-space: pre-wrap; overflow-wrap: anywhere; }
 .rich code { font-family: ui-monospace, monospace; background: var(--raised); border-radius: 4px; padding: 0 0.25em; }
 .session { outline: none; }
