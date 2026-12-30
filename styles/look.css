@@ -131,7 +131,7 @@ fieldset.card > legend + * { clear: both; }
 :where([data-theme='artistic']) .card:nth-child(3n) { box-shadow: 6px 6px 0 var(--d3); }
 :where([data-theme='artistic']) .btn { border: 2px solid var(--ink); border-radius: 0; box-shadow: 4px 4px 0 var(--d2); }
 :where([data-theme='artistic']) .btn.primary { background: linear-gradient(110deg, var(--btn), var(--btn2)); }
-@media (min-width: 40rem) {
+@media (min-width: 40rem) and (max-width: 999.98px), (min-width: 65rem) {
   [data-theme='artistic'] .grid:not(.stats) > .card:first-child { grid-column: 1 / -1; }
 }
 [data-theme='artistic'] .banners .banner { border: 3px solid var(--ink); border-radius: 18px; background: var(--surface2); }
@@ -168,3 +168,5 @@ fieldset.card > legend + * { clear: both; }
 [data-theme='techno'] .count strong { font-size: clamp(4rem, 22vw, 7rem); text-shadow: 0 0 22px var(--d1); }
 [data-theme='techno'] h1 { font-size: clamp(1.5rem, 6vw, 2.4rem); }
 [data-theme='techno'] .top { border: 2px solid var(--d2); border-radius: 6px; }
+/* The shared Sample Data cards set their own padding: keep the text right of the margin line. */
+[data-theme='light'] .sample-cards > .card { padding-left: 2.9rem; }

@@ -9,6 +9,7 @@ async function tabTo(page, locator) {
 }
 
 test('add a gap, take a starter deck and drill it using only the keyboard', async ({ page }) => {
+  await page.route('https://openrouter.ai/**', (r) => r.fulfill({ json: { data: [] }, headers: { 'access-control-allow-origin': '*' } })); // tabbing may pass the assistant
   await page.clock.install({ time: new Date(2027, 0, 15, 9, 0, 0) });
   await page.goto('./#/');
   await tabTo(page, page.getByRole('button', { name: 'Add a gap' }));

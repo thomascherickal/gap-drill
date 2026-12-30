@@ -21,6 +21,23 @@ const review = {
   introduced: 'bool', overdue: 'bool',
 };
 
+const day = (s) => new Date(`${s}T12:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+const named = (list, id) => list.find((r) => r.id === id).name; // every sample link resolves
+const deckCards = (all, deckId) => all.cards.filter((c) => c.deckId === deckId).length;
+/** The Sample Data tab: gaps by how well you know them, decks by kind, cards by deck, ratings by gap. */
+const sampleView = {
+  sections: [
+    { collection: 'gaps', title: 'Gaps', groupBy: (g) => `Know it ${g.rating} of 4`,
+      item: (g, all) => ({ title: g.name, lines: [`Asked for in ${g.asked} of ${g.of} postings`, `${deckCards(all, all.decks.find((d) => d.gapId === g.id).id)} cards ready to drill`] }) },
+    { collection: 'decks', title: 'Decks', groupBy: (d) => (d.starter ? 'Starter decks' : 'Hand-written decks'),
+      item: (d, all) => ({ title: d.name, lines: [`For the gap: ${named(all.gaps, d.gapId)}`, `${deckCards(all, d.id)} cards`] }) },
+    { collection: 'cards', title: 'Cards', groupBy: (c, all) => named(all.decks, c.deckId),
+      item: (c) => ({ title: c.front, lines: [c.back, c.due ? `Due ${day(c.due)}` : 'New: not drilled yet'] }) },
+    { collection: 'reviews', title: 'Ratings', groupBy: (r, all) => named(all.gaps, r.gapId),
+      item: (r, all) => ({ title: all.cards.find((c) => c.id === r.cardId).front, lines: [`Rated ${r.rating} on ${day(r.day)}`] }) },
+  ],
+};
+
 export const app = {
   slug: 'gap-drill',
   name: 'Gap Drill',
@@ -31,6 +48,7 @@ export const app = {
   labels: { gaps: 'gaps', decks: 'decks', cards: 'cards', reviews: 'ratings' },
   repair,
   sample,
+  sampleView,
   explain: {
     what: "Gap Drill turns the skills a job asks for, and you are still building, into short flashcard drills. It uses spaced repetition: cards you know come back rarely, cards you miss come back soon, and a session stops after ten minutes so it stays a daily habit.",
     steps: [
