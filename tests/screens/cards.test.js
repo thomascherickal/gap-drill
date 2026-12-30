@@ -8,7 +8,7 @@ describe('cards', () => {
     const ctx = await start('card/sample-d-sql', { sample: true });
     click('Save');
     await settle();
-    expect(ctx.store.data.cards).toHaveLength(18);
+    expect(ctx.store.data.cards).toHaveLength(180);
     type(labelled('Front'), 'New `q`');
     type(labelled('Back'), 'New a');
     expect($('.flash code').textContent).toBe('q');
@@ -36,7 +36,7 @@ describe('cards', () => {
     go(ctx, 'card/sample-d-sql/sample-sql-0');
     click('Delete card');
     await settle();
-    expect(ctx.store.data.cards).toHaveLength(17);
+    expect(ctx.store.data.cards).toHaveLength(179);
     go(ctx, 'card/nope');
     expect($('h1').textContent).toBe('That deck is gone');
   });
@@ -50,7 +50,7 @@ describe('cards', () => {
     expect(ctx.store.data.cards.filter((c) => c.deckId === 'sample-d-sql')).toHaveLength(15);
     click('Delete this deck');
     await settle();
-    expect(ctx.store.data.decks).toHaveLength(2);
+    expect(ctx.store.data.decks).toHaveLength(29);
     go(ctx, 'deck/nope');
     expect($('h1').textContent).toBe('That deck is gone');
   });

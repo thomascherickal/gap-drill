@@ -31,6 +31,20 @@ export const app = {
   labels: { gaps: 'gaps', decks: 'decks', cards: 'cards', reviews: 'ratings' },
   repair,
   sample,
+  ai: {
+    queries: [
+      "Which skill gap should I drill first, based on my decks?",
+      "Write five flashcards for the basics of Kubernetes networking.",
+      "Explain spaced repetition and why short daily drills work.",
+      "Turn this job posting's missing skills into a two-week study plan.",
+      "Give me a quick quiz on SQL joins, one question at a time.",
+      "How do I know when a gap is closed well enough for an interview?",
+      "Suggest a small project that proves I learned this skill.",
+      "Rewrite my hardest card so the answer is easier to remember.",
+      "What is a realistic number of new cards to add each day?",
+      "How should I talk about a skill I am still learning in an interview?",
+    ],
+  },
   routes: [
     { path: '', label: 'Drill', render: homeScreen },
     { path: 'gaps', label: 'My Gaps', render: gapsScreen },

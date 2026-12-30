@@ -43,11 +43,11 @@ describe('gaps and decks', () => {
     expect(ctx.store.data.gaps[0]).toMatchObject({ name: 'SQL joins', sample: false });
     click('Delete this gap');
     await settle();
-    expect(ctx.store.data.gaps).toHaveLength(2);
-    expect(ctx.store.data.cards).toHaveLength(12);
+    expect(ctx.store.data.gaps).toHaveLength(29);
+    expect(ctx.store.data.cards).toHaveLength(174);
     $$('.toast button')[0].click();
     await settle();
-    expect(ctx.store.data.cards).toHaveLength(18);
+    expect(ctx.store.data.cards).toHaveLength(180);
     go(ctx, 'gap/nope');
     expect($('h1').textContent).toBe('That gap is gone');
   });

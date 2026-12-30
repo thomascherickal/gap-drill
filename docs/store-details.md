@@ -22,7 +22,7 @@ Add a gap, give it a starter deck or your own cards, then press Start. Press Spa
 
 ## Privacy and offline use
 
-Your gaps and cards stay in your browser. There is no account, no tracking and no AI. After the first visit the whole app works with no connection. Export a backup file whenever you like, and import it on another device.
+Your gaps and cards stay in your browser. There is no account and no tracking. An optional AI assistant works only with your own OpenRouter key, and only what you ask it leaves the device. After the first visit the whole app works with no connection. Export a backup file whenever you like, and import it on another device.
 
 ## Install it
 
