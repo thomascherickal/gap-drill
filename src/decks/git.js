@@ -1,0 +1,17 @@
+export default ['Git', [
+  ['Merge or rebase for a branch others also use?', 'Merge. Rebasing rewrites commits that others already have.'],
+  ['How do you undo a pushed commit safely?', '`git revert <commit>` makes a new commit that reverses it.'],
+  ['How do you unstage a file but keep the edit?', '`git restore --staged <file>`'],
+  ['What is the difference between `fetch` and `pull`?', '`fetch` downloads. `pull` downloads and then merges or rebases into your branch.'],
+  ['When would you use `git stash`?', 'To set unfinished changes aside, switch task, then bring them back with `git stash pop`.'],
+  ['How do you copy one commit onto your branch?', '`git cherry-pick <commit>`'],
+  ['How do you find which commit introduced a bug?', '`git bisect` searches the history by halves while you mark each step good or bad.'],
+  ['How do you find a commit you seem to have lost?', '`git reflog` shows where HEAD has been.'],
+  ['What is a fast-forward?', 'Moving a branch pointer ahead when it has no commits of its own. No merge commit is made.'],
+  ['What does `.gitignore` not do?', 'It does not stop tracking a file that is already committed.'],
+  ['You committed a password. Is deleting it enough?', 'No. It stays in history. Change the password first, then clean the history.'],
+  ['How do you fix the last commit message before pushing?', '`git commit --amend`'],
+  ['What is a detached HEAD?', 'You have a commit checked out, not a branch. Make a branch to keep new work.'],
+  ['How do you see what you are about to commit?', '`git diff --staged`'],
+  ['What makes a commit easy to review?', 'One logical change, with a message that says why.'],
+]];

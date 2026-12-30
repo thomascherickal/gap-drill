@@ -1,0 +1,17 @@
+export default ['Cloud and Containers', [
+  ['Container or virtual machine?', 'A container shares the host kernel and starts fast. A VM runs its own kernel and isolates more strongly.'],
+  ['What is the difference between an image and a container?', 'An image is the packaged files and settings. A container is a running instance of it.'],
+  ['Why copy the dependency list before the source in a Dockerfile?', 'The install layer stays cached until the dependencies change.'],
+  ['Where should a container keep data that must survive?', 'In a volume or an external service, not in the container filesystem.'],
+  ['Why use a multi-stage build?', 'Build tools stay out of the final image, so it is smaller with less to attack.'],
+  ['What does Kubernetes do when a pod dies in a Deployment?', 'It starts a replacement to keep the declared number running.'],
+  ['What is a Kubernetes Service for?', 'A stable address for a changing set of pods.'],
+  ['Liveness or readiness probe for "not ready for traffic yet"?', 'Readiness. A failed liveness probe restarts the container.'],
+  ['When would you choose serverless functions?', 'For uneven, short, event-driven work. Watch for cold starts and time limits.'],
+  ['Object storage or a block disk for user uploads?', 'Object storage. It scales and is reachable by any server.'],
+  ['What does least privilege mean?', 'Give each user or service only the permissions it needs.'],
+  ['How should a service get secrets?', 'From a secret manager or injected settings, never from the image or the repository.'],
+  ['What is infrastructure as code good for?', 'The same setup every time, reviewed and versioned like other code.'],
+  ['Why run in more than one availability zone?', 'So one data centre failing does not take the service down.'],
+  ['Blue-green or canary release?', 'Blue-green switches all traffic between two copies. Canary sends a small share first.'],
+]];

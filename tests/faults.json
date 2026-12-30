@@ -1,0 +1,16 @@
+[
+  ["src/rules/schedule.js", "Math.floor(x + 0.5 + 1e-9)", "Math.floor(x)"],
+  ["src/rules/schedule.js", "MAX_INTERVAL = 180", "MAX_INTERVAL = 181"],
+  ["src/rules/schedule.js", "MIN_EASE = 1.3", "MIN_EASE = 1.2"],
+  ["src/rules/schedule.js", "reps === 1 ? 3", "reps === 1 ? 4"],
+  ["src/rules/schedule.js", "STICKY_AT = 4", "STICKY_AT = 5"],
+  ["src/rules/schedule.js", "Math.min(3, queue.length)", "Math.min(2, queue.length)"],
+  ["src/rules/schedule.js", "Math.max(interval + 1, ", "Math.max(interval, "],
+  ["src/rules/schedule.js", "interval * ease * 1.3", "interval * ease * 1.2"],
+  ["src/rules/dates.js", "d.getHours() < 4", "d.getHours() < 1"],
+  ["src/rules/order.js", "(4 - rating)", "(5 - rating)"],
+  ["src/rules/queue.js", "OVERDUE_CAP = 60", "OVERDUE_CAP = 61"],
+  ["src/rules/queue.js", "card.back.trim() !== ''", "true"],
+  ["src/rules/progress.js", "< 30)", "< 31)"],
+  ["src/rules/csv.js", "seen.has(id)", "false"]
+]

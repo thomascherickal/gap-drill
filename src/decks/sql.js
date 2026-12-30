@@ -1,0 +1,17 @@
+export default ['SQL', [
+  ['When would you use `LEFT JOIN` instead of `INNER JOIN`?', 'When you must keep every row from the left table, even with no match. The right columns are then `NULL`.'],
+  ['`WHERE` or `HAVING` to filter on `COUNT(*)`?', '`HAVING`. `WHERE` filters rows before grouping; `HAVING` filters groups after.'],
+  ['How do you test for a missing value?', '`col IS NULL`. `col = NULL` is never true.'],
+  ['What does `COUNT(col)` skip that `COUNT(*)` does not?', 'Rows where `col` is `NULL`.'],
+  ['`UNION` or `UNION ALL`?', '`UNION ALL` keeps duplicates and is cheaper. `UNION` removes them.'],
+  ['What makes a good column for an index?', 'One you often filter or join on, with many different values. Each index also makes writes slower.'],
+  ['How do you get one row per customer with their order count?', '```\nSELECT customer_id, COUNT(*)\nFROM orders\nGROUP BY customer_id;\n```'],
+  ['How does a window function differ from `GROUP BY`?', 'It computes across related rows but keeps every row. Example: `SUM(x) OVER (PARTITION BY team)`.'],
+  ['Why can `NOT IN (subquery)` return nothing unexpectedly?', 'If the subquery yields a `NULL`, no row can be proven absent. Prefer `NOT EXISTS`.'],
+  ['What does a transaction give you?', 'All of its changes happen or none do. Use `COMMIT` to keep them and `ROLLBACK` to undo.'],
+  ['What is a primary key for?', 'It identifies each row. It must be unique and not null.'],
+  ['What does a foreign key protect?', 'A row cannot point to a parent row that does not exist.'],
+  ['How do you stop SQL injection?', 'Send values as query parameters (`?` or named). Never paste user text into the SQL string.'],
+  ['How do you rank rows inside each group?', '```\nROW_NUMBER() OVER (\n  PARTITION BY team ORDER BY score DESC)\n```'],
+  ['When would you denormalise?', 'When reads matter far more than writes and joins are too slow. You must then keep the copies in step.'],
+]];

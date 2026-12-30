@@ -1,0 +1,17 @@
+export default ['System Design', [
+  ['Vertical or horizontal scaling first?', 'Vertical is simplest until you hit a machine limit or need redundancy. Then add more machines.'],
+  ['When would you add a cache?', 'When the same data is read far more than it changes. Decide how it expires or is invalidated first.'],
+  ['What does a load balancer need from your app servers?', 'Little or no local state, so any server can take any request.'],
+  ['When would you use a message queue?', 'When work can happen later, or the producer must survive a slow or failed consumer.'],
+  ['Why make a consumer idempotent?', 'Many queues deliver a message more than once. Doing it twice must do no harm.'],
+  ['Read replicas solve which problem?', 'Too many reads. They do not add write capacity, and they may lag behind.'],
+  ['When would you shard a database?', 'When one machine cannot hold the data or the writes. Choose a key that spreads load evenly.'],
+  ['SQL or a key-value store?', 'SQL for joins and transactions. Key-value for simple lookups by key at very large scale.'],
+  ['What does a CDN do for you?', 'Serves files from places near users, cutting delay and load on your origin.'],
+  ['During a network partition, what must you trade?', 'Consistency or availability.'],
+  ['Why set timeouts on every remote call?', 'Without one, a slow dependency ties up your workers until everything stalls.'],
+  ['How should clients retry?', 'With exponential backoff and random jitter, and a limit, so they do not all hit at once.'],
+  ['What does a circuit breaker do?', 'After repeated failures it stops calling for a while, so the failing service can recover.'],
+  ['How do you protect an API from one noisy user?', 'Rate limit per user or key, for example with a token bucket.'],
+  ['What do you ask first in a design interview?', 'What it must do, who uses it, and the rough scale of reads, writes and data.'],
+]];

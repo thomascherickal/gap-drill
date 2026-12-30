@@ -1,0 +1,17 @@
+export default ['Linux and Networking', [
+  ['How do you find which process listens on a port?', '`ss -ltnp` lists listening TCP sockets with their processes.'],
+  ['What does permission `640` mean?', 'Owner reads and writes, group reads, others get nothing.'],
+  ['What is a pipe for?', 'It sends one command output into the next: `ps aux | grep python`'],
+  ['How do you follow a log as it grows?', '`tail -f app.log`'],
+  ['`SIGTERM` or `SIGKILL` first?', '`SIGTERM`, which lets the process clean up. `SIGKILL` cannot be caught.'],
+  ['The disk is full. Where do you look?', '`df -h` shows which filesystem. `du -sh *` shows what is large.'],
+  ['TCP or UDP for live voice?', 'UDP. A late packet is useless, so do not wait to resend it.'],
+  ['What does DNS do?', 'It turns a name into records such as IP addresses. Answers are cached for their TTL.'],
+  ['What does HTTP status 502 suggest?', 'A gateway or proxy got a bad answer from the server behind it.'],
+  ['401 or 403?', '401: not authenticated. 403: you are known or refused, and may not do this.'],
+  ['What does TLS give a connection?', 'Encryption, integrity and proof of the server identity through its certificate.'],
+  ['Which HTTP methods should be safe to repeat?', 'GET, PUT and DELETE are idempotent. POST usually is not.'],
+  ['What is an environment variable good for?', 'Passing settings to a process without changing its code.'],
+  ['How do you check whether a host port is reachable?', '`nc -vz host 443`'],
+  ['What does `127.0.0.1` refer to?', 'This machine only. A service bound there is not reachable from outside.'],
+]];

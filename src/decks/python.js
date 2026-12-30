@@ -1,0 +1,17 @@
+export default ['Python', [
+  ['When would you choose a tuple over a list?', 'When the items should not change, or you need a hashable value such as a dictionary key.'],
+  ['When would you choose a set over a list?', 'When you test membership often or need unique items. A set lookup is constant time on average.'],
+  ['What is risky about `def add(x, items=[])`?', 'The default list is created once and shared between calls. Use `None` and create the list inside.'],
+  ['What does `a is b` test, compared with `a == b`?', '`is` tests that both names point to the same object. `==` tests equal values.'],
+  ['When would you use a generator instead of a list?', 'When the data is large or endless and you read it once. It makes items only when asked.'],
+  ['What does `with open(path) as f:` guarantee?', 'The file is closed when the block ends, even if an error is raised.'],
+  ['How do you get a default for a missing dictionary key?', '```\nd.get(key, default)\n```\nIt does not add the key.'],
+  ['What does `[x * x for x in range(4)]` give?', '`[0, 1, 4, 9]`'],
+  ['Why catch `ValueError` and not use a bare `except:`?', 'A bare except also hides bugs and Ctrl-C. Catch only what you can handle.'],
+  ['What is the difference between `list.sort()` and `sorted(list)`?', '`sort()` changes the list and returns `None`. `sorted()` returns a new list.'],
+  ['What does `b = a` do when `a` is a list?', 'Both names point to the same list. Copy it with `a.copy()` when you need a separate one.'],
+  ['When would you use `collections.Counter`?', 'To count items.\n```\nCounter("aab")["a"]  # 2\n```'],
+  ['What does `enumerate` give you in a loop?', 'Pairs of index and item, so you do not need `range(len(x))`.'],
+  ['What does a decorator do?', 'It takes a function and returns a new one, often to add logging, caching or checks around it.'],
+  ['Threads or processes for CPU-heavy work in standard CPython?', 'Processes. The global interpreter lock stops threads from running Python code in parallel. Threads suit waiting on input and output.'],
+]];

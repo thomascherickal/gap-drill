@@ -1,0 +1,17 @@
+export default ['Data Structures and Algorithms', [
+  ['When would you choose a hash map over a sorted array?', 'For fast lookup by key. Choose the sorted array when you need order or range queries.'],
+  ['What must be true before you can binary search?', 'The data is sorted (or the condition flips only once). Each step halves the range: O(log n).'],
+  ['Stack or queue for breadth-first search?', 'Queue. A stack gives depth-first search.'],
+  ['When would you use a heap?', 'When you repeatedly need the smallest or largest item. Push and pop are O(log n), peek is O(1).'],
+  ['Array or linked list for access by position?', 'Array: O(1). A linked list must walk there: O(n).'],
+  ['What is the usual clue for two pointers?', 'A sorted array or a string, and you look for a pair or shrink a window from both ends.'],
+  ['When would you use a sliding window?', 'For the best contiguous subarray or substring under a rule. Each item enters and leaves once: O(n).'],
+  ['What two things make dynamic programming fit?', 'Overlapping subproblems and optimal substructure.'],
+  ['Which search finds the shortest path in an unweighted graph?', 'Breadth-first search.'],
+  ['When is Dijkstra not safe?', 'When an edge weight is negative. Use Bellman-Ford.'],
+  ['Merge sort or quicksort when you need stable order?', 'Merge sort. It is stable and O(n log n) in the worst case, at the cost of extra memory.'],
+  ['What does recursion cost in memory?', 'One stack frame per level, so O(depth). Deep recursion can overflow.'],
+  ['When would you use a trie?', 'For prefix lookups such as autocomplete. Lookup costs the length of the word.'],
+  ['What does union-find answer quickly?', 'Whether two items are connected, while you keep joining groups.'],
+  ['Why is appending to a dynamic array amortised O(1)?', 'It grows by a factor, so costly copies are rare and average out.'],
+]];

@@ -1,0 +1,17 @@
+export default ['LLM and RAG Basics', [
+  ['When would you choose RAG over fine-tuning?', 'When answers need facts that change or must be cited. Fine-tuning suits style and format.'],
+  ['What is a token?', 'A piece of text the model reads and writes, often part of a word.'],
+  ['What is an embedding?', 'A list of numbers that places similar meanings near each other.'],
+  ['Why split documents into chunks?', 'So search returns the relevant passage and it fits the prompt.'],
+  ['What goes wrong with chunks that are too small?', 'They lose the context needed to make sense.'],
+  ['When would you add keyword search to vector search?', 'When exact terms matter, such as error codes or product names.'],
+  ['What does a reranker do?', 'It rescores a shortlist of results more carefully and puts the best first.'],
+  ['What is a hallucination?', 'A fluent answer that is not supported by facts or the given sources.'],
+  ['What does lowering temperature do?', 'Makes output less varied. It does not make it true.'],
+  ['What is the context window?', 'The most text the model can consider at once, input and output together.'],
+  ['What is prompt injection?', 'Text in input or retrieved documents that tries to override your instructions.'],
+  ['How do you limit prompt injection damage?', 'Treat model output as untrusted and give tools the least power, with human approval for risky actions.'],
+  ['How do you measure a RAG system?', 'Check retrieval and answers separately against a fixed set of questions.'],
+  ['What do few-shot examples do?', 'Show the model the pattern you want inside the prompt.'],
+  ['How do you cut cost without changing the task?', 'Send less context, cache repeated parts and use a smaller model where tests still pass.'],
+]];
