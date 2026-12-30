@@ -31,6 +31,17 @@ export const app = {
   labels: { gaps: 'gaps', decks: 'decks', cards: 'cards', reviews: 'ratings' },
   repair,
   sample,
+  explain: {
+    what: "Gap Drill turns the skills a job asks for, and you are still building, into short flashcard drills. It uses spaced repetition: cards you know come back rarely, cards you miss come back soon, and a session stops after ten minutes so it stays a daily habit.",
+    steps: [
+      "Open My Gaps and add a skill you keep seeing in job postings.",
+      "Give it a starter deck or write your own cards: a question on the front, the answer on the back.",
+      "Open Drill and press Start. Press Space to reveal the answer, then 1 to 4 to rate how well you knew it.",
+      "Come back each day: the app picks the cards that are due.",
+      "Open Progress to see which gaps are closing and which need more work.",
+    ],
+    preview: "gaps",
+  },
   ai: {
     queries: [
       "Which skill gap should I drill first, based on my decks?",

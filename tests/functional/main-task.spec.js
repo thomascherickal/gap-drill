@@ -10,7 +10,7 @@ async function tabTo(page, locator) {
 
 test('add a gap, take a starter deck and drill it using only the keyboard', async ({ page }) => {
   await page.clock.install({ time: new Date(2027, 0, 15, 9, 0, 0) });
-  await page.goto('./');
+  await page.goto('./#/');
   await tabTo(page, page.getByRole('button', { name: 'Add a gap' }));
   await page.keyboard.press('Enter');
   await tabTo(page, page.getByLabel('Skill'));
